@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Helping Hands by Barbara</title>
+  <meta name="description" content="Compassionate care and support services for elderly individuals. Barbara is here to lend a helping hand.">
+  <meta property="og:title" content="Helping Hands by Barbara">
+  <meta property="og:description" content="Compassionate care and support services for elderly individuals.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#9547F5">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="container">
+      <nav class="nav-inner">
+        <a href="#" class="logo">
+          <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg"><path d="M32 4C22 4 14 10 10 20c-2 5-1 11 2 16 4 6 10 12 20 24 10-12 16-18 20-24 3-5 4-11 2-16C50 10 42 4 32 4zm0 30c-5.5 0-10-4.5-10-10s4.5-10 10-10 10 4.5 10 10-4.5 10-10 10z"/></svg>
+          Helping Hands
+        </a>
+        <ul class="nav-links">
+          <li><a href="#services">Services</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <button class="hamburger" id="menuToggle" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- MOBILE NAV -->
+  <div class="mobile-nav" id="mobileNav">
+    <button class="close-btn" id="menuClose" aria-label="Close menu">&times;</button>
+    <a href="#services" class="mobile-link">Services</a>
+    <a href="#gallery" class="mobile-link">Gallery</a>
+    <a href="#about" class="mobile-link">About</a>
+    <a href="#contact" class="mobile-link">Contact</a>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-content">
+      <h1>Compassionate Care for Your Loved Ones</h1>
+      <p>Barbara provides personalized support and companionship for elderly individuals, helping them live with dignity, comfort, and joy every single day.</p>
+      <a href="#contact" class="btn-primary">Get in Touch</a>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services">
+    <div class="container">
+      <h2 class="section-heading center">WHAT WE OFFER</h2>
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="icon">
+            <svg viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+          </div>
+          <h3>Companion Care</h3>
+          <p>Friendly visits, conversation, and emotional support to brighten each day and reduce feelings of isolation.</p>
+        </div>
+        <div class="service-card">
+          <div class="icon">
+            <svg viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-7 3c1.93 0 3.5 1.57 3.5 3.5S13.93 13 12 13s-3.5-1.57-3.5-3.5S10.07 6 12 6zm7 13H5v-.23c0-.62.28-1.2.76-1.58C7.47 15.82 9.64 15 12 15s4.53.82 6.24 2.19c.48.38.76.97.76 1.58V19z"/></svg>
+          </div>
+          <h3>Personal Assistance</h3>
+          <p>Help with daily tasks like meal preparation, light housekeeping, medication reminders, and personal grooming.</p>
+        </div>
+        <div class="service-card">
+          <div class="icon">
+            <svg viewBox="0 0 24 24"><path d="M18.92 6.01C18.72 5.42 18.16 5 17.5 5h-11c-.66 0-1.21.42-1.42 1.01L3 12v8c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-1h12v1c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-8l-2.08-5.99zM6.5 16c-.83 0-1.5-.67-1.5-1.5S5.67 13 6.5 13s1.5.67 1.5 1.5S7.33 16 6.5 16zm11 0c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5zM5 11l1.5-4.5h11L19 11H5z"/></svg>
+          </div>
+          <h3>Transportation</h3>
+          <p>Safe rides to medical appointments, grocery stores, social events, and anywhere your loved one needs to go.</p>
+        </div>
+        <div class="service-card">
+          <div class="icon">
+            <svg viewBox="0 0 24 24"><path d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5c-1.66 0-3 1.34-3 3s1.34 3 3 3zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5C6.34 5 5 6.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5zm8 0c-.29 0-.62.02-.97.05 1.16.84 1.97 1.97 1.97 3.45V19h6v-2.5c0-2.33-4.67-3.5-7-3.5z"/></svg>
+          </div>
+          <h3>Volunteer Opportunities</h3>
+          <p>Join our network of dedicated volunteers committed to making a difference in the lives of elderly community members.</p>
+        </div>
+        <div class="service-card">
+          <div class="icon">
+            <svg viewBox="0 0 24 24"><path d="M20 6h-4V4c0-1.1-.9-2-2-2h-4c-1.1 0-2 .9-2 2v2H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2zm-6 0h-4V4h4v2z"/></svg>
+          </div>
+          <h3>Errand Running</h3>
+          <p>Grocery shopping, prescription pickups, post office visits, and other errands handled with care and reliability.</p>
+        </div>
+        <div class="service-card">
+          <div class="icon">
+            <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+          </div>
+          <h3>Wellness Checks</h3>
+          <p>Regular check-ins to ensure safety, health, and well-being — giving families peace of mind every day.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section id="gallery" class="section-alt">
+    <div class="container">
+      <h2 class="section-heading center">MAKING A DIFFERENCE EVERY DAY</h2>
+      <div class="gallery-grid">
+        <img src="https://images.unsplash.com/photo-1576765608535-5f04d1e3f289?w=600&q=80" alt="Elderly woman smiling with caregiver" loading="lazy">
+        <img src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?w=600&q=80" alt="Helping hands community service" loading="lazy">
+        <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=600&q=80" alt="Caregiver assisting elderly person" loading="lazy">
+        <img src="https://images.unsplash.com/photo-1581579438747-104c53d7fbc4?w=600&q=80" alt="Elderly couple enjoying outdoors" loading="lazy">
+        <img src="https://images.unsplash.com/photo-1544027993-37dbfe43562a?w=600&q=80" alt="Volunteer helping senior citizen" loading="lazy">
+        <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=600&q=80" alt="Community care and support" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="container">
+      <div class="about-split">
+        <div class="about-image">
+          <img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?w=600&q=80" alt="Barbara - Helping Hands founder" loading="lazy">
+        </div>
+        <div class="about-text">
+          <h2>Meet Barbara</h2>
+          <p>With over 15 years of experience in elder care, Barbara founded Helping Hands with a simple mission: to ensure every senior in our community feels valued, supported, and never alone.</p>
+          <p>Whether it's a warm conversation over tea, a ride to a doctor's appointment, or help around the house, Barbara and her team of compassionate volunteers are here to lend a helping hand — every single day.</p>
+          <p><strong>Our promise:</strong> Treat every client like family, with patience, respect, and genuine care.</p>
+          <a href="#contact" class="btn-primary">Schedule a Visit</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section-alt">
+    <div class="container">
+      <div class="contact-split">
+        <div class="contact-info">
+          <h2>CONTACT US</h2>
+          <h3>Better yet, see us in person!</h3>
+          <p>We love our clients, so feel free to visit during normal business hours or give us a call anytime.</p>
+
+          <h3>Helping Hands by Barbara</h3>
+          <p>
+            <strong>Phone:</strong> <a href="tel:+15551234567">(555) 123-4567</a><br>
+            <strong>Email:</strong> <a href="mailto:barbara@helpinghandsbybarbara.com">barbara@helpinghandsbybarbara.com</a>
+          </p>
+
+          <h3>Hours</h3>
+          <table class="hours-table">
+            <tr><td>Monday – Friday</td><td>9:00 AM – 5:00 PM</td></tr>
+            <tr><td>Saturday</td><td>10:00 AM – 2:00 PM</td></tr>
+            <tr><td>Sunday</td><td>Closed</td></tr>
+          </table>
+        </div>
+
+        <div class="contact-form">
+          <h3>Drop us a line!</h3>
+          <form id="contactForm" action="#" method="POST">
+            <div class="form-group">
+              <input type="text" id="name" name="name" placeholder=" " required>
+              <label for="name">Name</label>
+            </div>
+            <div class="form-group">
+              <input type="email" id="email" name="email" placeholder=" " required>
+              <label for="email">Email *</label>
+            </div>
+            <div class="form-group">
+              <textarea id="message" name="message" rows="4" placeholder=" " required></textarea>
+              <label for="message">Message</label>
+            </div>
+            <button type="submit" class="btn-primary">Send</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SUBSCRIBE -->
+  <section class="subscribe-section">
+    <div class="container">
+      <h2>Stay Connected</h2>
+      <p>Sign up for our newsletter to receive updates on services, volunteer opportunities, and community events.</p>
+      <form class="subscribe-form" id="subscribeForm">
+        <input type="email" placeholder="Enter your email" required>
+        <button type="submit" class="btn-primary">Sign Up</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <ul class="footer-nav">
+        <li><a href="#services">Services</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="#">Privacy Policy</a></li>
+      </ul>
+      <p class="business-name">Helping Hands by Barbara</p>
+      <p class="copyright">Copyright &copy; 2025 Helping Hands by Barbara — All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
